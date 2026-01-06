@@ -1,0 +1,10 @@
+{
+  "name": "Push Notification POC",
+  "short_name": "Push POC",
+  "description": "A Quasar POC for testing push notifications",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#027be3",
+  "start_url": "/",
+  "icons": []
+}
